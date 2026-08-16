@@ -1,0 +1,26 @@
+{
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "122 Принципиальный Тримбл § 0",
+      "server": "my.khakiblaise.icu",
+      "server_port": 443,
+      "uuid": "c3ca558d-1893-4b97-9c88-e4de938933b5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hollywoodreporter.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qSMh6W-6OU_iVLuz8HcoidKLca6AKpjx64Qs5kfhJT4",
+          "short_id": "f28efe8313ef"
+        }
+      },
+      "packet_encoding": "xudp"
+    }
+  ]
+}
